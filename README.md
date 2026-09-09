@@ -1,43 +1,22 @@
+<div align="center">
+
 # Selected Work
 
-## Русский
+Short, maintained routes into Samandar Mansurkhodjaev's strongest product, engineering, automation and QA work.
 
-Публичная навигационная точка по выбранным проектам **Самандара Мансурходжаева**.
+[Main portfolio](https://samandarmansurkhodjaev2713.github.io/CV-Samandar/) · [Full project atlas](https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase) · [QA evidence](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio)
 
-Этот репозиторий нужен не как отдельный “проект ради проекта”, а как короткий вход в самые сильные материалы: карточки, live demos, публичный код и безопасные case studies приватных работ.
+</div>
 
-## Рекомендуемый маршрут
+## Choose a route / Выберите направление
 
-| Направление | Что открыть |
+| Direction | Best starting points |
 |---|---|
-| Полная витрина | [Private Projects Showcase](https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase) |
-| Карточки проектов | [Project Card Gallery](https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/tree/main/cards) |
-| Embedded / IoT | [Sentinel Edge / smart-system](https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system) |
-| Telegram automation | [Task-manager](https://github.com/SamandarMansurkhodjaev2713/Task-manager) |
-| Health-tech mobile | [cardioguard](https://github.com/SamandarMansurkhodjaev2713/cardioguard) |
-| Visual frontend | [3d-landing](https://github.com/SamandarMansurkhodjaev2713/3d-landing) |
+| Product & AI | [Klawis](https://klawis.uz), [Softly](https://softlylove.uz), [DentForma case](https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/dentforma.md) |
+| Enterprise systems | [TTYL case](https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/ttyl-platform.md), [Dostupnoe Pravo](https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo) |
+| Business automation | [MeetingFlow](https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/meetingflow-ru-uz.md), [Telegram + Sheets Bot](https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/telegram-sheets-task-bot.md), [B24 Analyst](https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/b24-agent.md) |
+| Quality engineering | [QA Portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio), [Project quality matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md) |
+| Frontend & interaction | [Frontend index](https://github.com/SamandarMansurkhodjaev2713/frontend-work-index), [Gorilla concept](https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/), [3D Landing](https://samandarmansurkhodjaev2713.github.io/3d-landing/) |
+| Mobile, desktop & embedded | [CardioGuard](https://github.com/SamandarMansurkhodjaev2713/cardioguard), [Sentinel Edge](https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system), [med-exe case](https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/blob/main/cards/med-exe.md) |
 
-## Что это доказывает
-
-Портфолио не ограничено одной зоной: есть full-stack, AI automation, embedded/IoT, Telegram workflows, mobile health-tech, visual frontend и приватные коммерческие системы, описанные без раскрытия кода.
-
-## English
-
-Public routing point for selected work by **Samandar Mansurkhodjaev**.
-
-This repository exists not as a “project for the sake of a project”, but as a short entry point into the strongest materials: cards, live demos, public code and safe case studies for private work.
-
-## Recommended Route
-
-| Direction | What to open |
-|---|---|
-| Full showcase | [Private Projects Showcase](https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase) |
-| Project cards | [Project Card Gallery](https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase/tree/main/cards) |
-| Embedded / IoT | [Sentinel Edge / smart-system](https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system) |
-| Telegram automation | [Task-manager](https://github.com/SamandarMansurkhodjaev2713/Task-manager) |
-| Health-tech mobile | [cardioguard](https://github.com/SamandarMansurkhodjaev2713/cardioguard) |
-| Visual frontend | [3d-landing](https://github.com/SamandarMansurkhodjaev2713/3d-landing) |
-
-## What This Proves
-
-The portfolio is not limited to one narrow area: it includes full-stack, AI automation, embedded/IoT, Telegram workflows, mobile health-tech, visual frontend and private commercial systems documented without exposing code.
+Private and commercial systems are represented through code-safe cases. Status, implemented scope and remaining release gates stay explicit.
