@@ -1,11 +1,11 @@
-<img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/banner-showcase.jpg" alt="Selected Work" width="100%">
+<img src="https://raw.githubusercontent.com/SamandarMansurkhodjaev2713/private-projects-showcase/main/assets/banner-showcase.jpg?v=3" alt="Selected Work" width="100%">
 
 ## Selected Work
 
 Шесть проектов, с которых стоит начать.<br>
 Six projects to start with.
 
-<p><a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase"><b>Все проекты · All projects</b></a> · <a href="https://samandarmansurkhodjaev2713.github.io/CV-Samandar/">Портфолио · Portfolio</a> · <a href="https://github.com/SamandarMansurkhodjaev2713">GitHub</a></p>
+<p><a href="https://github.com/SamandarMansurkhodjaev2713/private-projects-showcase"><b>Все проекты · All projects</b></a> · <a href="https://github.com/SamandarMansurkhodjaev2713">GitHub</a></p>
 
 <table>
 <tr>
